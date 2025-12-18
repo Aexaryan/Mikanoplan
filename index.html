@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts: Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <title>Mikano: The Future of Canadian Auto-Care</title>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav class="navbar container">
+        <div style="font-size: 1.5rem; font-weight: 900; letter-spacing: -0.05em;">
+            MIKANO<span style="color: var(--color-brand-accent);">.</span>
+        </div>
+        <div class="nav-links">
+            <a href="#executive">Executive</a>
+            <a href="#market">Market</a>
+            <a href="#operational">Ops</a>
+            <a href="#tech">Tech</a>
+            <a href="#economics">Economics</a>
+            <a href="budget.html" style="color: var(--color-brand-accent);">Budget</a>
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-bg-circle-1"></div>
+        <div class="header-bg-circle-2"></div>
+
+        <div class="header-content">
+            <div class="brand-icon">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+            <h1 style="font-size: 3.5rem; margin-bottom: 1rem; line-height: 1.1;">
+                MIKANO
+            </h1>
+            <p style="font-size: 1.75rem; color: #bfdbfe; font-weight: 300; margin-bottom: 2rem;">
+                The Digital Infrastructure for Canada’s Automotive Aftermarket
+            </p>
+            <p style="font-size: 1.125rem; color: #94a3b8; max-width: 600px; margin: 0 auto;">
+                A Data-Driven Business Plan for Expansion into the GTA Market.
+            </p>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container content-wrapper">
+
+        <!-- 01. EXECUTIVE SUMMARY -->
+        <section id="executive" class="card-panel">
+            <div style="border-bottom: 4px solid var(--color-brand-accent); padding-bottom: 1rem; margin-bottom: 2rem;">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    Executive Summary
+                </h2>
+            </div>
+
+            <p style="font-size: 1.125rem; color: var(--color-text-muted); margin-bottom: 2rem;">
+                Mikano is a two-sided digital marketplace disrupting the $18.8B Canadian auto service sector. We solve
+                the "Trust Gap" by providing on-demand roadside dispatch and competitive bidding for repairs.
+            </p>
+
+            <div class="grid-2">
+                <!-- Chart -->
+                <div>
+                    <h3
+                        style="text-align: center; font-size: 1.25rem; margin-bottom: 1rem; color: var(--color-text-main);">
+                        The Problem: Price Opacity</h3>
+                    <p style="font-size: 0.9rem; margin-bottom: 1rem; color: var(--color-text-muted);">Dealerships are
+                        now 80% more expensive than independent shops.</p>
+                    <div class="chart-box">
+                        <canvas id="pricingGapChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Sentiment/Solution -->
+                <div>
+                    <h3
+                        style="text-align: center; font-size: 1.25rem; margin-bottom: 1rem; color: var(--color-text-main);">
+                        The Goal: 10% Market Share</h3>
+
+                    <div class="stats-bar">
+                        <div style="display: flex; flex-direction: column; width: 100%;">
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 0.5rem;">
+                                <span
+                                    style="font-size: 2.25rem; font-weight: 900; color: var(--color-brand-primary);">55%</span>
+                                <span style="font-weight: 500; font-size: 0.875rem;">Drivers cite "Price Opacity" as #1
+                                    Frustration</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 55%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="padding: 1rem; background: #f8fafc; border-radius: 0.5rem;">
+                        <span
+                            style="display: block; font-size: 0.75rem; color: #64748b; text-transform: uppercase; font-weight: 700; margin-bottom: 0.5rem;">The
+                            Solution</span>
+                        <p style="font-size: 0.95rem; color: var(--color-text-main);">An asset-light platform where
+                            vetted mechanics compete for jobs, secured by an escrow-style "Mikano Wallet."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02. MARKET -->
+        <section id="market" class="card-panel">
+            <div
+                style="border-bottom: 4px solid var(--color-brand-primary); padding-bottom: 1rem; margin-bottom: 2rem;">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-chart-line" style="color: var(--color-brand-primary);"></i>
+                    Market Research: The "Perfect Storm" in 2025
+                </h2>
+                <p style="color: var(--color-text-muted);">Our strategy is built on three specific 2025 market shifts:
+                </p>
+            </div>
+
+            <div class="grid-3">
+                <div>
+                    <span style="font-weight: 700; color: var(--color-text-main);">Trend 1</span>
+                    <h3 style="font-size: 1.5rem; color: var(--color-brand-primary);">The "Ageing Fleet"</h3>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem; color: var(--color-text-muted);">Avg vehicle age
+                        hit 10.5 years. Older cars require 1.8+ visits/year (up 20% since 2022).</p>
+                    <div class="chart-box" style="height: 180px; margin-top: 1rem;">
+                        <canvas id="fleetAgeChart"></canvas>
+                    </div>
+                </div>
+
+                <div>
+                    <span style="font-weight: 700; color: var(--color-text-main);">Trend 2</span>
+                    <h3 style="font-size: 1.5rem; color: var(--color-brand-primary);">The Trust Gap</h3>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem; color: var(--color-text-muted);">Dealership trust
+                        is dropping. Customers prioritize digital transparency and price.</p>
+                    <div class="chart-box" style="height: 180px; margin-top: 1rem;">
+                        <canvas id="digitalAdoptionChart"></canvas>
+                    </div>
+                </div>
+
+                <div>
+                    <span style="font-weight: 700; color: var(--color-text-main);">Trend 3</span>
+                    <h3 style="font-size: 1.5rem; color: var(--color-brand-primary);">Digital Transformation</h3>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem; color: var(--color-text-muted);">40% of all
+                        bookings are now digital. Mikano is positioned at the center.</p>
+
+                    <div style="margin-top: 2rem;">
+                        <div
+                            style="font-size: 0.8rem; font-weight: 700; color: var(--color-text-light); margin-bottom: 0.25rem;">
+                            DIGITAL BOOKINGS</div>
+                        <div
+                            style="background: #e2e8f0; height: 1.5rem; border-radius: 4px; position:relative; overflow:hidden;">
+                            <div
+                                style="background: var(--color-brand-primary); width: 40%; height: 100%; display: flex; align-items: center; padding-left: 0.5rem; color: white; font-size: 0.75rem;">
+                                40%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03. SOLUTION STACK (OPS & TECH) -->
+        <section class="section" style="margin-bottom: 4rem;">
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <h2 style="font-size: 2.25rem;">The "Asset-Light" Operational Model</h2>
+                <p style="color: var(--color-text-muted);">Investors value scalability. Unlike CAA, Mikano does not own
+                    trucks or garages.</p>
+            </div>
+
+            <div class="grid-3">
+                <!-- OPS -->
+                <div id="operational" class="step-card">
+                    <div class="step-icon">
+                        <i class="fa-solid fa-truck-tow"></i>
+                    </div>
+                    <h3 style="text-align: center; margin-bottom: 0.5rem;">Phase 1: Towing</h3>
+                    <p style="text-align: center; font-size: 0.875rem; color: var(--color-text-muted);">TSSEA Framework
+                    </p>
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-check"></i> Provincially Certified Towers</li>
+                        <li><i class="fa-solid fa-check"></i> Ontario 2024 Compliance</li>
+                        <li><i class="fa-solid fa-check"></i> Max Rate Schedule</li>
+                    </ul>
+                </div>
+
+                <!-- BIDDING -->
+                <div class="step-card">
+                    <div class="step-icon">
+                        <i class="fa-solid fa-certificate"></i>
+                    </div>
+                    <h3 style="text-align: center; margin-bottom: 0.5rem;">Phase 2: Vetting</h3>
+                    <p style="text-align: center; font-size: 0.875rem; color: var(--color-text-muted);">Red Seal
+                        Standard</p>
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-check"></i> 310S License Linked</li>
+                        <li><i class="fa-solid fa-check"></i> Professional Only</li>
+                        <li><i class="fa-solid fa-check"></i> "Trust Moat"</li>
+                    </ul>
+                </div>
+
+                <!-- TECH -->
+                <div id="tech" class="step-card step-card-dark">
+                    <div class="step-icon step-icon-dark">
+                        <i class="fa-solid fa-wallet"></i>
+                    </div>
+                    <h3 style="text-align: center; margin-bottom: 0.5rem;">Proprietary Tech</h3>
+                    <p style="text-align: center; font-size: 0.875rem; color: #94a3b8;">The Mikano Wallet</p>
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-check" style="color:var(--color-brand-accent);"></i> User: Pre-load
+                            Funds</li>
+                        <li><i class="fa-solid fa-check" style="color:var(--color-brand-accent);"></i> Mech: Escrowed
+                            Security</li>
+                        <li><i class="fa-solid fa-check" style="color:var(--color-brand-accent);"></i> FINTRAC MSB Reg
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- OUR MOAT -->
+        <section id="moat" class="card-panel">
+            <h2 class="section-title">
+                <i class="fa-solid fa-shield-halved"></i>
+                Our Moat: Why We Win
+            </h2>
+            <p style="color: var(--color-text-muted); margin-bottom: 2rem; max-width: 800px;">
+                Why will we win where others have failed? Our "Moat" is built on four pillars. We are an asset-light
+                platform—we don't own the tow trucks or the garages; we own the data and the trust.
+            </p>
+
+            <div class="grid-4" style="text-align: center;">
+                <div>
+                    <div
+                        style="width: 3.5rem; height: 3.5rem; background: #dbeafe; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+                        <i class="fa-solid fa-users-slash"
+                            style="color: var(--color-brand-primary); font-size: 1.25rem;"></i>
+                    </div>
+                    <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Zero Barriers</h3>
+                    <p style="font-size: 0.85rem; color: var(--color-text-muted);">No membership fees, unlike
+                        traditional roadside clubs.</p>
+                </div>
+                <div>
+                    <div
+                        style="width: 3.5rem; height: 3.5rem; background: #dbeafe; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+                        <i class="fa-solid fa-certificate"
+                            style="color: var(--color-brand-primary); font-size: 1.25rem;"></i>
+                    </div>
+                    <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Vetted Quality</h3>
+                    <p style="font-size: 0.85rem; color: var(--color-text-muted);">Every mechanic is Red Seal (310S)
+                        certified—no exceptions.</p>
+                </div>
+                <div>
+                    <div
+                        style="width: 3.5rem; height: 3.5rem; background: #dbeafe; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+                        <i class="fa-solid fa-scale-balanced"
+                            style="color: var(--color-brand-primary); font-size: 1.25rem;"></i>
+                    </div>
+                    <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">True Transparency</h3>
+                    <p style="font-size: 0.85rem; color: var(--color-text-muted);">Real-time bidding engine creates a
+                        fair market price.</p>
+                </div>
+                <div>
+                    <div
+                        style="width: 3.5rem; height: 3.5rem; background: #dbeafe; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+                        <i class="fa-solid fa-chart-line"
+                            style="color: var(--color-brand-primary); font-size: 1.25rem;"></i>
+                    </div>
+                    <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Scalability</h3>
+                    <p style="font-size: 0.85rem; color: var(--color-text-muted);">Asset-light platform scaling without
+                        physical overhead.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BUSINESS LOGIC & WALLET -->
+        <section id="wallet-logic" class="section" style="margin-bottom: 4rem;">
+            <div class="card-panel"
+                style="background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); color: white;">
+                <div class="grid-2" style="align-items: center;">
+                    <div>
+                        <h2 class="section-title" style="color: white; margin-bottom: 1rem;">
+                            <i class="fa-solid fa-wallet" style="color: var(--color-brand-accent);"></i>
+                            Business Logic & The Wallet
+                        </h2>
+                        <p style="color: #cbd5e1; margin-bottom: 1.5rem; font-size: 1.05rem;">
+                            The engine of our growth is the <strong>Mikano Wallet</strong>. By acting as the escrow
+                            layer, we solve the biggest headache in the industry: payment disputes. This efficiency
+                            leads to a <strong>5.2x LTV to CAC ratio</strong>.
+                        </p>
+                        <p style="color: #94a3b8; font-size: 0.9rem; font-style: italic;">
+                            "We aren't just a service provider; we are the financial infrastructure of Canadian
+                            auto-care."
+                        </p>
+                    </div>
+
+                    <!-- Wallet Flow Visual -->
+                    <div
+                        style="background: rgba(255,255,255,0.05); padding: 1.5rem; border-radius: 1rem; border: 1px solid rgba(255,255,255,0.1);">
+                        <h3
+                            style="text-align: center; margin-bottom: 1.5rem; font-size: 1rem; color: var(--color-brand-accent); text-transform: uppercase; letter-spacing: 1px;">
+                            The Escrow Flow</h3>
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: center; text-align: center;">
+                            <div>
+                                <i class="fa-solid fa-user"
+                                    style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #60a5fa;"></i>
+                                <div style="font-size: 0.75rem; color: #cbd5e1;">Driver</div>
+                            </div>
+                            <i class="fa-solid fa-arrow-right" style="color: #475569;"></i>
+                            <div>
+                                <div
+                                    style="background: var(--color-brand-primary); width: 3rem; height: 3rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 0.5rem;">
+                                    <i class="fa-solid fa-lock" style="color: white;"></i>
+                                </div>
+                                <div style="font-size: 0.75rem; color: white; font-weight: 700;">Escrow</div>
+                            </div>
+                            <i class="fa-solid fa-arrow-right" style="color: #475569;"></i>
+                            <div>
+                                <i class="fa-solid fa-wrench"
+                                    style="font-size: 1.5rem; margin-bottom: 0.5rem; color: #f97316;"></i>
+                                <div style="font-size: 0.75rem; color: #cbd5e1;">Mechanic</div>
+                            </div>
+                        </div>
+                        <div
+                            style="text-align: center; margin-top: 1rem; padding-top: 1rem; border-top: 1px dashed rgba(255,255,255,0.1);">
+                            <span style="font-size: 0.8rem; color: #22c55e;"><i class="fa-solid fa-check-circle"></i>
+                                Funds Guaranteed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 04. UNIT ECONOMICS -->
+            <section id="economics" class="card-panel" style="background: var(--color-brand-dark); color: white;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                    <div>
+                        <h2 class="section-title">
+                            <i class="fa-solid fa-coins" style="color: var(--color-brand-accent);"></i>
+                            <span style="color: white;">Unit Economics & Revenue</span>
+                        </h2>
+                        <p style="color: #94a3b8;">The "Investor Math": LTV > 3x CAC</p>
+                    </div>
+                    <div
+                        style="background: var(--color-brand-primary); padding: 0.5rem 1.5rem; border-radius: 99px; font-weight: 700;">
+                        LTV:CAC = 5.2x
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div>
+                        <ul style="list-style: none;">
+                            <li
+                                style="display: flex; justify-content: space-between; border-bottom: 1px solid #334155; padding: 1rem 0;">
+                                <span>Avg Order Value (AOV)</span>
+                                <span style="font-weight: 700; color: var(--color-brand-accent);">$450 <span
+                                        style="font-weight:400; font-size:0.8em; color:#94a3b8;">(Repair ($302) +
+                                        Tow)</span></span>
+                            </li>
+                            <li
+                                style="display: flex; justify-content: space-between; border-bottom: 1px solid #334155; padding: 1rem 0;">
+                                <span>Take Rate</span>
+                                <span style="font-weight: 700; color: var(--color-brand-accent);">12.5% <span
+                                        style="font-weight:400; font-size:0.8em; color:#94a3b8;">(Commission)</span></span>
+                            </li>
+                            <li
+                                style="display: flex; justify-content: space-between; border-bottom: 1px solid #334155; padding: 1rem 0;">
+                                <span>CAC</span>
+                                <span style="font-weight: 700; color: #f87171;">$35.00 <span
+                                        style="font-weight:400; font-size:0.8em; color:#94a3b8;">(Social +
+                                        Search)</span></span>
+                            </li>
+                            <li
+                                style="display: flex; justify-content: space-between; border-bottom: 1px solid #334155; padding: 1rem 0;">
+                                <span>Transaction Freq</span>
+                                <span style="font-weight: 700; color: white;">1.6x / year</span>
+                            </li>
+                            <li
+                                style="display: flex; justify-content: space-between; border-bottom: 1px solid #334155; padding: 1rem 0;">
+                                <span>LTV (3-Year)</span>
+                                <span style="font-weight: 700; color: #4ade80;">$185.00 <span
+                                        style="font-weight:400; font-size:0.8em; color:#94a3b8;">(Net
+                                        Profit)</span></span>
+                            </li>
+                        </ul>
+
+                        <div style="margin-top: 2rem;">
+                            <span
+                                style="display:block; font-size: 0.8rem; text-transform:uppercase; color: #94a3b8; margin-bottom: 1rem;">Revenue
+                                Projection (3Y)</span>
+                            <div class="chart-box" style="height: 200px;">
+                                <canvas id="revenueChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chart-box">
+                        <canvas id="ltvCacChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 06. SWOT ANALYSIS -->
+            <section id="swot" class="card-panel">
+                <h2 class="section-title">SWOT Analysis</h2>
+                <div class="grid-2">
+                    <div
+                        style="background:#f0fae8; border-left:4px solid #4ade80; padding:1.5rem; border-radius:0.5rem;">
+                        <h3 style="color:#15803d; font-size:1.1rem; margin-bottom:0.5rem;">Strengths</h3>
+                        <p style="font-size:0.9rem;">Brand name (Mikano); Asset-light; Licensed-only supply.</p>
+                    </div>
+                    <div
+                        style="background:#fef2f2; border-left:4px solid #f87171; padding:1.5rem; border-radius:0.5rem;">
+                        <h3 style="color:#b91c1c; font-size:1.1rem; margin-bottom:0.5rem;">Weaknesses</h3>
+                        <p style="font-size:0.9rem;">Reliance on 3rd party towing response times.</p>
+                    </div>
+                    <div
+                        style="background:#eff6ff; border-left:4px solid #3b82f6; padding:1.5rem; border-radius:0.5rem;">
+                        <h3 style="color:#1d4ed8; font-size:1.1rem; margin-bottom:0.5rem;">Opportunities</h3>
+                        <p style="font-size:0.9rem;">EV-specific roadside (fastest growing segment); Insurance
+                            integration.
+                        </p>
+                    </div>
+                    <div
+                        style="background:#fff7ed; border-left:4px solid #f97316; padding:1.5rem; border-radius:0.5rem;">
+                        <h3 style="color:#c2410c; font-size:1.1rem; margin-bottom:0.5rem;">Threats</h3>
+                        <p style="font-size:0.9rem;">Direct competition from "Digital-First" dealership portals.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 07. ROADMAP -->
+            <section id="roadmap" class="card-panel">
+                <h2 class="section-title"><i class="fa-solid fa-map-location-dot"></i> Roadmap to Launch (GTA Focus)
+                </h2>
+                <div class="grid-3">
+                    <div
+                        style="background: #eff6ff; padding: 1.5rem; border-radius: 1rem; border-left: 4px solid var(--color-brand-primary);">
+                        <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Q1: Validation</h3>
+                        <p style="color: var(--color-text-muted); font-size: 0.875rem;">Tech Beta + FINTRAC Registration
+                            +
+                            Onboarding 50 Red Seal Shops in Mississauga/Brampton.</p>
+                    </div>
+                    <div
+                        style="background: #eff6ff; padding: 1.5rem; border-radius: 1rem; border-left: 4px solid var(--color-brand-primary);">
+                        <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Q2: Marketing Launch</h3>
+                        <p style="color: var(--color-text-muted); font-size: 0.875rem;">"Winter Readiness" Campaign.
+                            Target:
+                            10,000 Wallet downloads.</p>
+                    </div>
+                    <div
+                        style="background: #f0f9ff; padding: 1.5rem; border-radius: 1rem; border-left: 4px solid var(--color-brand-dark);">
+                        <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Q3: Expansion</h3>
+                        <p style="color: var(--color-text-muted); font-size: 0.875rem;">North York & Scarborough.
+                            Introduction of "Mikano Pro" SaaS for mechanics.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 08. BMC -->
+            <section id="bmc" class="section">
+                <h2 class="section-title">Business Model Canvas</h2>
+
+                <!-- BMC Container -->
+                <div
+                    style="border: 1px solid var(--color-border); border-radius: 0.75rem; overflow: hidden; background: #f8fafc; box-shadow: var(--shadow-card);">
+
+                    <!-- TOP ROW (5 Columns) -->
+                    <div
+                        style="display: grid; grid-template-columns: repeat(5, 1fr); min-height: 400px; border-bottom: 1px solid var(--color-border);">
+
+                        <!-- 1. Key Partners -->
+                        <div style="padding: 1.25rem; border-right: 1px solid var(--color-border);">
+                            <span class="bmc-title">Key Partners</span>
+                            <ul class="bmc-list" style="list-style: none;">
+                                <li style="margin-bottom: 0.75rem;"><strong>• Independent Towing Fleets:</strong>
+                                    TSSEA-certified partners for on-demand dispatch.</li>
+                                <li style="margin-bottom: 0.75rem;"><strong>• Licensed Mechanics:</strong> Red Seal
+                                    (310S)
+                                    technicians in the GTA.</li>
+                                <li style="margin-bottom: 0.75rem;"><strong>• Parts Distributors:</strong> (Napa,
+                                    Benson)
+                                    for integrated supply chain.</li>
+                                <li style="margin-bottom: 0.75rem;"><strong>• FinTech/Banks:</strong> Escrow and wallet
+                                    management (FINTRAC compliant).</li>
+                            </ul>
+                        </div>
+
+                        <!-- 2. Column: Activities & Resources -->
+                        <div
+                            style="border-right: 1px solid var(--color-border); display: flex; flex-direction: column;">
+                            <!-- Key Activities -->
+                            <div style="padding: 1.25rem; border-bottom: 1px solid var(--color-border); flex: 1;">
+                                <span class="bmc-title">Key Activities</span>
+                                <ul class="bmc-list" style="list-style: none;">
+                                    <li style="margin-bottom: 0.5rem;"><strong>• Platform Maintenance:</strong> App
+                                        stability and GPS dispatching.</li>
+                                    <li style="margin-bottom: 0.5rem;"><strong>• Vetting & Compliance:</strong>
+                                        Continuous
+                                        verification of mechanic licenses.</li>
+                                    <li style="margin-bottom: 0.5rem;"><strong>• Marketing:</strong> Hyper-local GTA SEO
+                                        and
+                                        driver acquisition.</li>
+                                    <li style="margin-bottom: 0.5rem;"><strong>• Dispute Resolution:</strong> Mediating
+                                        repair quality issues.</li>
+                                </ul>
+                            </div>
+                            <!-- Key Resources -->
+                            <div style="padding: 1.25rem; flex: 1;">
+                                <span class="bmc-title">Key Resources</span>
+                                <ul class="bmc-list" style="list-style: none;">
+                                    <li style="margin-bottom: 0.5rem;"><strong>• Technology Stack:</strong> Proprietary
+                                        bidding algorithm and digital wallet.</li>
+                                    <li style="margin-bottom: 0.5rem;"><strong>• Brand Heritage:</strong> Mikano name
+                                        (trust
+                                        & reliability).</li>
+                                    <li style="margin-bottom: 0.5rem;"><strong>• Network:</strong> Database of vetted
+                                        GTA
+                                        service providers.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 3. Value Propositions -->
+                        <div
+                            style="padding: 1.25rem; border-right: 1px solid var(--color-border); background: #eff6ff;">
+                            <span class="bmc-title">Value Propositions</span>
+                            <ul class="bmc-list" style="list-style: none;">
+                                <li style="margin-bottom: 1rem;"><strong>• For Drivers:</strong> 20-30% savings via
+                                    bidding;
+                                    total price transparency; 24/7 GTA roadside rescue.</li>
+                                <li style="margin-bottom: 1rem;"><strong>• For Mechanics:</strong> Guaranteed payment
+                                    via
+                                    Escrow; low-cost lead generation; no chasing invoices.</li>
+                            </ul>
+                        </div>
+
+                        <!-- 4. Column: Relationships & Channels -->
+                        <div
+                            style="border-right: 1px solid var(--color-border); display: flex; flex-direction: column;">
+                            <!-- Customer Relationships -->
+                            <div style="padding: 1.25rem; border-bottom: 1px solid var(--color-border); flex: 1;">
+                                <span class="bmc-title">Customer Relationships</span>
+                                <ul class="bmc-list" style="list-style: none;">
+                                    <li style="margin-bottom: 0.5rem;"><strong>• Self-Service:</strong> Fully automated
+                                        app
+                                        for bidding.</li>
+                                    <li style="margin-bottom: 0.5rem;"><strong>• Trust-Based:</strong> Ratings/reviews
+                                        system.</li>
+                                    <li style="margin-bottom: 0.5rem;"><strong>• Concierge Support:</strong> 24/7
+                                        emergency
+                                        support line.</li>
+                                    <li style="margin-bottom: 0.5rem;"><strong>• Loyalty:</strong> "Mikano Miles" for
+                                        repeat
+                                        repairs.</li>
+                                </ul>
+                            </div>
+                            <!-- Channels -->
+                            <div style="padding: 1.25rem; flex: 1;">
+                                <span class="bmc-title">Channels</span>
+                                <ul class="bmc-list" style="list-style: none;">
+                                    <li style="margin-bottom: 0.5rem;"><strong>• Mobile Apps:</strong> iOS and Android
+                                        stores.</li>
+                                    <li style="margin-bottom: 0.5rem;"><strong>• Strategic SEO:</strong> Targeting "Tow
+                                        truck Brampton" / "Cheap mechanic Toronto."</li>
+                                    <li style="margin-bottom: 0.5rem;"><strong>• B2B:</strong> Insurance brokers and
+                                        fleets.
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 5. Customer Segments -->
+                        <div style="padding: 1.25rem;">
+                            <span class="bmc-title">Customer Segments</span>
+                            <ul class="bmc-list" style="list-style: none;">
+                                <li style="margin-bottom: 0.75rem;"><strong>• GTA Commuters:</strong> Daily drivers
+                                    (Toronto/Peel/York).</li>
+                                <li style="margin-bottom: 0.75rem;"><strong>• Used Car Owners:</strong> Out-of-warranty
+                                    vehicles (8+ years old).</li>
+                                <li style="margin-bottom: 0.75rem;"><strong>• Gig Workers:</strong> Uber/Delivery
+                                    drivers
+                                    requiring minimal downtime.</li>
+                            </ul>
+                        </div>
+
+                    </div>
+
+                    <!-- BOTTOM ROW (2 Columns) -->
+                    <div style="display: grid; grid-template-columns: 1fr 1fr;">
+
+                        <!-- Cost Structure -->
+                        <div style="padding: 1.25rem; border-right: 1px solid var(--color-border);">
+                            <span class="bmc-title">Cost Structure</span>
+                            <ul class="bmc-list"
+                                style="list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                <li><strong>• Platform Dev:</strong> Ongoing R&D and hosting.</li>
+                                <li><strong>• Marketing/CAC:</strong> Driver acquisition costs.</li>
+                                <li><strong>• Legal/Compliance:</strong> FINTRAC, TSSEA, insurance.</li>
+                                <li><strong>• Support Staff:</strong> GTA-based customer success team.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Revenue Streams -->
+                        <div style="padding: 1.25rem; background: #f0f9ff;">
+                            <span class="bmc-title" style="color: var(--color-brand-dark);">Revenue Streams</span>
+                            <ul class="bmc-list"
+                                style="list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                <li><strong>• Transaction Fee:</strong> 12.5% commission on repair bids.</li>
+                                <li><strong>• Wallet "Float":</strong> Interest earned on escrowed funds.</li>
+                                <li><strong>• Subscription:</strong> $49/mo "Mikano Pro" for mechanics.</li>
+                                <li><strong>• Referral Fees:</strong> 3-5% from parts distributors.</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- FOOTER -->
+            <footer>
+                <div class="header-bg-circle-1"></div>
+                <div style="position: relative; z-index: 10;">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Join the Revolution</h2>
+                    <p style="max-width: 600px; margin: 0 auto 1.5rem; color: #cbd5e1;">We are building the digital
+                        infrastructure for the $18B Canadian aftermarket.</p>
+                    <p style="font-size: 1.25rem; color: white; margin-bottom: 3rem; font-weight: 700;">
+                        Right now, we are seeking a $150,000 Strategic Investor.
+                    </p>
+                    <button class="btn-cta">Invest in Mikano</button>
+                </div>
+            </footer>
+
+    </main>
+    </footer>
+
+</body>
+
+</html>

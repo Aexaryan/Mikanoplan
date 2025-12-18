@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mikano | Year 1 Budget Plan</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Charts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav class="navbar container">
+        <div style="font-size: 1.5rem; font-weight: 900; letter-spacing: -0.05em;">
+            MIKANO<span style="color: var(--color-brand-accent);">.</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#executive">Executive</a>
+            <a href="index.html#market">Market</a>
+            <a href="index.html#economics">Economics</a>
+            <a href="budget.html" style="color: white; border-bottom: 2px solid var(--color-brand-accent);">Budget</a>
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-bg-circle-1"></div>
+        <div class="header-bg-circle-2"></div>
+
+        <div class="header-content">
+            <div class="brand-icon">
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+            </div>
+            <h1 style="font-size: 3rem; margin-bottom: 1rem; line-height: 1.1;">
+                Year 1 Budget Plan
+            </h1>
+            <div style="font-size: 2rem; color: #bfdbfe; font-weight: 700; margin-bottom: 1rem;">
+                Total Raise: $1,000,000 CAD
+            </div>
+            <p style="font-size: 1.125rem; color: #94a3b8; max-width: 600px; margin: 0 auto;">
+                Granular Capital Allocation & 3-Year Pro Forma Financials
+            </p>
+        </div>
+    </header>
+
+    <!-- CONTENT -->
+    <main class="container content-wrapper">
+
+        <!-- 1. BUDGET ALLOCATION -->
+        <section class="card-panel">
+            <div class="grid-2" style="align-items: center;">
+                <div>
+                    <h2 class="section-title">
+                        <i class="fa-solid fa-chart-pie" style="color: var(--color-brand-primary);"></i>
+                        1. Granular Capital Allocation
+                    </h2>
+                    <p style="color: var(--color-text-muted); margin-bottom: 1.5rem;">
+                        Allocation strategy focused on technical debt reduction and scalable market acquisition.
+                    </p>
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-circle" style="color: #2563eb;"></i> <strong>35%</strong> Tech &
+                            Infrastructure ($350k)</li>
+                        <li><i class="fa-solid fa-circle" style="color: #f97316;"></i> <strong>25%</strong> Marketing
+                            Funnel ($250k)</li>
+                        <li><i class="fa-solid fa-circle" style="color: #0f172a;"></i> <strong>20%</strong> Network
+                            Acquisition ($200k)</li>
+                        <li><i class="fa-solid fa-circle" style="color: #64748b;"></i> <strong>20%</strong>
+                            Ops/Risk/Contingency ($200k)</li>
+                    </ul>
+                </div>
+                <div class="chart-box" style="height: 300px;">
+                    <canvas id="budgetChart"></canvas>
+                </div>
+            </div>
+
+            <hr style="border: 0; border-top: 1px solid var(--color-border); margin: 2rem 0;">
+
+            <!-- Tech -->
+            <div style="margin-bottom: 2rem;">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+                    <h3 style="font-size: 1.25rem; color: var(--color-brand-primary);">A. Technical Debt &
+                        Infrastructure</h3>
+                    <span style="font-weight: 700;">$350,000</span>
+                </div>
+                <div class="grid-2">
+                    <ul class="check-list">
+                        <li style="align-items: flex-start;">
+                            <i class="fa-solid fa-code" style="margin-top: 5px;"></i>
+                            <div><strong>Full-Stack Dev (2 FTEs):</strong> $180,000<br><span
+                                    style="font-size:0.85rem; color:#64748b;">Lead Architect + Senior Dev.</span></div>
+                        </li>
+                        <li style="align-items: flex-start;">
+                            <i class="fa-solid fa-id-badge" style="margin-top: 5px;"></i>
+                            <div><strong>FINTRAC Integration:</strong> $45,000<br><span
+                                    style="font-size:0.85rem; color:#64748b;">Verified.me / Trulioo API.</span></div>
+                        </li>
+                    </ul>
+                    <ul class="check-list">
+                        <li style="align-items: flex-start;">
+                            <i class="fa-solid fa-server" style="margin-top: 5px;"></i>
+                            <div><strong>AWS Infrastructure:</strong> $35,000<br><span
+                                    style="font-size:0.85rem; color:#64748b;">RDS for bidding latency < 200ms.</span>
+                            </div>
+                        </li>
+                        <li style="align-items: flex-start;">
+                            <i class="fa-solid fa-gavel" style="margin-top: 5px;"></i>
+                            <div><strong>Reverse Auction Engine:</strong> $90,000<br><span
+                                    style="font-size:0.85rem; color:#64748b;">Proprietary Price vs. Proximity
+                                    logic.</span></div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Marketing -->
+            <div style="margin-bottom: 2rem;">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+                    <h3 style="font-size: 1.25rem; color: var(--color-brand-accent);">B. Scalable Marketing Funnel</h3>
+                    <span style="font-weight: 700;">$250,000</span>
+                </div>
+                <div class="grid-2">
+                    <ul class="check-list">
+                        <li style="align-items: flex-start;">
+                            <i class="fa-brands fa-google" style="margin-top: 5px;"></i>
+                            <div><strong>Paid Search (Google Ads):</strong> $120,000<br><span
+                                    style="font-size:0.85rem; color:#64748b;">High Intent (e.g., "Transmission repair
+                                    Mississauga").</span></div>
+                        </li>
+                        <li style="align-items: flex-start;">
+                            <i class="fa-brands fa-tiktok" style="margin-top: 5px;"></i>
+                            <div><strong>Social/Video:</strong> $80,000<br><span
+                                    style="font-size:0.85rem; color:#64748b;">Targeting "Repair Anxiety"
+                                    demographic.</span></div>
+                        </li>
+                    </ul>
+                    <div>
+                        <ul class="check-list">
+                            <li style="align-items: flex-start;">
+                                <i class="fa-solid fa-users-rays" style="margin-top: 5px;"></i>
+                                <div><strong>Referral Loop:</strong> $50,000<br><span
+                                        style="font-size:0.85rem; color:#64748b;">$15 credit for both parties.</span>
+                                </div>
+                            </li>
+                        </ul>
+                        <div
+                            style="background:#ecfdf5; padding: 0.75rem; border-radius: 0.5rem; border: 1px solid #10b981; margin-top: 0.5rem;">
+                            <p style="font-size: 0.85rem; color: #064e3b; font-weight: 600;">
+                                <i class="fa-solid fa-calculator"></i> Math Check: Blended CAC = $32.50
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Network -->
+            <div style="margin-bottom: 1rem;">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+                    <h3 style="font-size: 1.25rem; color: var(--color-brand-dark);">C. Network Acquisition</h3>
+                    <span style="font-weight: 700;">$200,000</span>
+                </div>
+                <div class="grid-3">
+                    <div style="background: #f8fafc; padding: 1rem; border-radius: 0.5rem;">
+                        <div style="font-weight: 700; margin-bottom: 0.25rem;">Onboarding (2 FTEs)</div>
+                        <div style="color: var(--color-brand-primary); font-weight: 700; margin-bottom: 0.25rem;">
+                            $120,000</div>
+                        <div style="font-size: 0.8rem; color: #64748b;">Physical vetting & training.</div>
+                    </div>
+                    <div style="background: #f8fafc; padding: 1rem; border-radius: 0.5rem;">
+                        <div style="font-weight: 700; margin-bottom: 0.25rem;">Hardware/Signage</div>
+                        <div style="color: var(--color-brand-primary); font-weight: 700; margin-bottom: 0.25rem;">
+                            $40,000</div>
+                        <div style="font-size: 0.8rem; color: #64748b;">"Mikano Certified" decals.</div>
+                    </div>
+                    <div style="background: #f8fafc; padding: 1rem; border-radius: 0.5rem;">
+                        <div style="font-weight: 700; margin-bottom: 0.25rem;">Incentives</div>
+                        <div style="color: var(--color-brand-primary); font-weight: 700; margin-bottom: 0.25rem;">
+                            $40,000</div>
+                        <div style="font-size: 0.8rem; color: #64748b;">Waived lead fees (3 mos).</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. UNIT ECONOMICS -->
+        <section class="section">
+            <h2 class="section-title">2. Updated Investment Logic & Unit Economics</h2>
+            <div class="card-panel" style="background: var(--color-brand-dark); color: white;">
+                <p style="margin-bottom: 1.5rem; color: #cbd5e1;">A ratio above 3x is "Good"; 6.6x is "Excellent" and
+                    indicates high efficiency.</p>
+                <div class="grid-4" style="text-align: center;">
+                    <div style="background: rgba(255,255,255,0.1); padding: 1rem; border-radius: 1rem;">
+                        <span
+                            style="display: block; font-size: 0.75rem; text-transform: uppercase; opacity: 0.7; margin-bottom: 0.5rem;">Revenue
+                            / Txn</span>
+                        <div style="font-size: 1.5rem; font-weight: 700;">$68.75</div>
+                        <div style="font-size: 0.75rem; opacity: 0.7;">$550 ARO x 12.5%</div>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.1); padding: 1rem; border-radius: 1rem;">
+                        <span
+                            style="display: block; font-size: 0.75rem; text-transform: uppercase; opacity: 0.7; margin-bottom: 0.5rem;">Gross
+                            LTV</span>
+                        <div style="font-size: 1.5rem; font-weight: 700; color: #60a5fa;">$330.00</div>
+                        <div style="font-size: 0.75rem; opacity: 0.7;">3 Years x 1.6 Freq</div>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.1); padding: 1rem; border-radius: 1rem;">
+                        <span
+                            style="display: block; font-size: 0.75rem; text-transform: uppercase; opacity: 0.7; margin-bottom: 0.5rem;">Contribution
+                            Margin</span>
+                        <div style="font-size: 1.5rem; font-weight: 700;">$231.00</div>
+                        <div style="font-size: 0.75rem; opacity: 0.7;">70% Net LTV</div>
+                    </div>
+                    <div
+                        style="background: var(--color-brand-accent); padding: 1rem; border-radius: 1rem; box-shadow: 0 0 20px rgba(249, 115, 22, 0.4);">
+                        <span
+                            style="display: block; font-size: 0.75rem; text-transform: uppercase; color: white; margin-bottom: 0.5rem; font-weight: 700;">LTV
+                            : CAC</span>
+                        <div style="font-size: 2rem; font-weight: 900; color: white;">6.6x</div>
+                        <div style="font-size: 0.75rem; color: white;">Based on $35 CAC</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. PRO FORMA -->
+        <section class="section">
+            <h2 class="section-title">3. 3-Year Pro Forma Financials</h2>
+            <div class="card-panel">
+                <div style="overflow-x: auto;">
+                    <table style="width: 100%; border-collapse: collapse; min-width: 600px;">
+                        <thead>
+                            <tr style="background: #f1f5f9; border-bottom: 2px solid var(--color-border);">
+                                <th style="text-align: left; padding: 1rem; color: var(--color-text-muted);">Metric</th>
+                                <th style="text-align: right; padding: 1rem; color: var(--color-brand-primary);">Year 1
+                                    (GTA)</th>
+                                <th style="text-align: right; padding: 1rem; color: var(--color-brand-dark);">Year 2
+                                    (Ontario)</th>
+                                <th style="text-align: right; padding: 1rem; color: var(--color-brand-dark);">Year 3
+                                    (National)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid var(--color-border);">
+                                <td style="padding: 1rem; font-weight: 500;">Active Users</td>
+                                <td style="text-align: right; padding: 1rem;">30,000</td>
+                                <td style="text-align: right; padding: 1rem;">110,000</td>
+                                <td style="text-align: right; padding: 1rem;">450,000</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--color-border);">
+                                <td style="padding: 1rem; font-weight: 500;">Annual Bookings</td>
+                                <td style="text-align: right; padding: 1rem;">48,000</td>
+                                <td style="text-align: right; padding: 1rem;">176,000</td>
+                                <td style="text-align: right; padding: 1rem;">720,000</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--color-border);">
+                                <td style="padding: 1rem; font-weight: 500;">GMV ($550 ARO)</td>
+                                <td style="text-align: right; padding: 1rem; color: #64748b;">$26.4 M</td>
+                                <td style="text-align: right; padding: 1rem; color: #64748b;">$96.8 M</td>
+                                <td style="text-align: right; padding: 1rem; color: #64748b;">$396.0 M</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--color-border); background: #eff6ff;">
+                                <td style="padding: 1rem; font-weight: 700; color: var(--color-brand-primary);">Net
+                                    Revenue (12.5%)</td>
+                                <td style="text-align: right; padding: 1rem; font-weight: 700;">$3.3 M</td>
+                                <td style="text-align: right; padding: 1rem; font-weight: 700;">$12.1 M</td>
+                                <td style="text-align: right; padding: 1rem; font-weight: 700;">$49.5 M</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--color-border);">
+                                <td style="padding: 1rem; font-weight: 500;">OpEx</td>
+                                <td style="text-align: right; padding: 1rem; color: #ef4444;">($3.8 M)</td>
+                                <td style="text-align: right; padding: 1rem; color: #ef4444;">($9.5 M)</td>
+                                <td style="text-align: right; padding: 1rem; color: #ef4444;">($35.0 M)</td>
+                            </tr>
+                            <tr style="background: #f8fafc;">
+                                <td style="padding: 1rem; font-weight: 900;">EBITDA</td>
+                                <td style="text-align: right; padding: 1rem; font-weight: 900; color: #ef4444;">($0.5 M)
+                                </td>
+                                <td style="text-align: right; padding: 1rem; font-weight: 900; color: #10b981;">$2.6 M
+                                </td>
+                                <td style="text-align: right; padding: 1rem; font-weight: 900; color: #10b981;">$14.5 M
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p style="font-size: 0.8rem; color: #94a3b8; margin-top: 1rem;">* Adjusted Year 1 GMV reflects realistic
+                    1.6x transaction rate.</p>
+            </div>
+        </section>
+
+        <!-- 4. EQUITY & RISK -->
+        <div class="grid-2">
+            <!-- Equity & ROI -->
+            <section class="card-panel" style="border: 1px solid var(--color-brand-primary);">
+                <h2 class="section-title" style="font-size: 1.5rem;">4. Investment ROI Framework</h2>
+                <p style="font-size: 0.9rem; color: #64748b; margin-bottom: 1.5rem;">
+                    Even at a lower initial valuation, the upside remains high because the entry price for the investor
+                    is lower.
+                </p>
+
+                <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid var(--color-border); background: #f8fafc;">
+                            <th style="text-align: left; padding: 0.75rem; color: var(--color-text-muted);">Metric</th>
+                            <th style="text-align: right; padding: 0.75rem; color: var(--color-brand-primary);">Year 1
+                                (Validation)</th>
+                            <th style="text-align: right; padding: 0.75rem; color: var(--color-brand-dark);">Year 3
+                                (Scale)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid var(--color-border);">
+                            <td style="padding: 0.75rem; font-weight: 500;">GMV</td>
+                            <td style="text-align: right; padding: 0.75rem;">$1,500,000</td>
+                            <td style="text-align: right; padding: 0.75rem;">$45,000,000</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--color-border);">
+                            <td style="padding: 0.75rem; font-weight: 500;">Revenue (12.5%)</td>
+                            <td style="text-align: right; padding: 0.75rem;">$187,500</td>
+                            <td style="text-align: right; padding: 0.75rem;">$5,625,000</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--color-border);">
+                            <td style="padding: 0.75rem; font-weight: 500;">Active Users</td>
+                            <td style="text-align: right; padding: 0.75rem;">10,000</td>
+                            <td style="text-align: right; padding: 0.75rem;">450,000</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--color-border); background: #eff6ff;">
+                            <td style="padding: 0.75rem; font-weight: 700;">Est. Valuation</td>
+                            <td style="text-align: right; padding: 0.75rem; font-weight: 700;">$1M (Current)</td>
+                            <td style="text-align: right; padding: 0.75rem; font-weight: 700;">$65M - $90M</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--color-border);">
+                            <td style="padding: 0.75rem; font-weight: 500;">Value of 15% Stake</td>
+                            <td style="text-align: right; padding: 0.75rem;">$150,000</td>
+                            <td style="text-align: right; padding: 0.75rem; color: #10b981; font-weight: 700;">$9.7M -
+                                $13.5M</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.75rem; font-weight: 900; color: var(--color-brand-primary);">Multiple
+                            </td>
+                            <td style="text-align: right; padding: 0.75rem; font-weight: 900;">1.0x</td>
+                            <td
+                                style="text-align: right; padding: 0.75rem; font-weight: 900; color: var(--color-brand-accent); font-size: 1.1rem;">
+                                65x - 90x</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Risk -->
+            <section class="card-panel">
+                <h2 class="section-title" style="font-size: 1.5rem;">5. Risk & Compliance</h2>
+                <ul class="check-list">
+                    <li style="align-items: flex-start; margin-bottom: 1rem;">
+                        <i class="fa-solid fa-scale-balanced" style="color: #ef4444; margin-top: 5px;"></i>
+                        <div>
+                            <strong>FINTRAC Compliance (MSB):</strong>
+                            <p style="font-size: 0.85rem; color: #64748b; margin-top: 0.2rem;">Allocating $30k for
+                                Compliance Officer.</p>
+                        </div>
+                    </li>
+                    <li style="align-items: flex-start; margin-bottom: 1rem;">
+                        <i class="fa-solid fa-file-contract" style="color: #ef4444; margin-top: 5px;"></i>
+                        <div>
+                            <strong>Consumer Protection Act:</strong>
+                            <p style="font-size: 0.85rem; color: #64748b; margin-top: 0.2rem;">Digital "Bid" serves as
+                                binding legal estimate.</p>
+                        </div>
+                    </li>
+                    <li style="align-items: flex-start;">
+                        <i class="fa-solid fa-ghost" style="color: #ef4444; margin-top: 5px;"></i>
+                        <div>
+                            <strong>"Ghosting" Risk:</strong>
+                            <p style="font-size: 0.85rem; color: #64748b; margin-top: 0.2rem;">Lifetime Warranty only
+                                valid for in-app payments.</p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+        <!-- FOOTER -->
+        <footer>
+            <div class="header-bg-circle-1"></div>
+            <div style="position: relative; z-index: 10;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Join the Revolution</h2>
+                <p style="max-width: 600px; margin: 0 auto 1.5rem; color: #cbd5e1;">We are building the digital
+                    infrastructure for the $18.8B Canadian aftermarket.</p>
+                <p style="font-size: 1.25rem; color: white; margin-bottom: 3rem; font-weight: 700;">
+                    Right now, we are seeking a $150,000 Strategic Investor.
+                </p>
+                <button class="btn-cta">Invest in Mikano</button>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
